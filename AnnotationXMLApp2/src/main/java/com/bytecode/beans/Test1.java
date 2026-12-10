@@ -1,8 +1,10 @@
 package com.bytecode.beans;
 
+import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
 @Component("t1")
+@Primary
 public class Test1 implements I1{
 
 	@Override

@@ -2,7 +2,7 @@ package com.bytecode.beans;
 
 import org.springframework.stereotype.Component;
 
-@Component("t3")
+@Component
 public class Test3 implements I1 {
 
 	@Override
